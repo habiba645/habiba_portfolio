@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Habiba Salah – Flutter & Full-Stack Developer specialising in AI-powered mobile applications and geospatial solutions. Based in Egypt.">
+  <meta name="keywords" content="Flutter developer, Dart, Firebase, Full-Stack, AI integration, Egypt, mobile development">
+  <meta name="author" content="Habiba Salah">
+  <meta property="og:title" content="Habiba Salah – Flutter & Full-Stack Developer">
+  <meta property="og:description" content="AI-Powered Applications & Real-World Solutions">
+  <meta property="og:type" content="website">
+  <title>Habiba Salah – Flutter & Full-Stack Developer</title>
+  <style>
+    body { margin:0; padding:0; background-color:#060810; overflow:hidden; }
+    #loading {
+      position:fixed; inset:0; background:#060810;
+      display:flex; align-items:center; justify-content:center;
+      flex-direction:column; gap:16px; z-index:9999; transition:opacity 0.5s;
+    }
+    .dots { display:flex; gap:8px; }
+    .dot { width:10px;height:10px;border-radius:50%;background:#00FFD1;animation:pulse 1.4s ease-in-out infinite; }
+    .dot:nth-child(2){animation-delay:0.2s;background:#A78BFA;}
+    .dot:nth-child(3){animation-delay:0.4s;}
+    #loading p { color:#8B949E;font-family:sans-serif;font-size:13px; }
+    @keyframes pulse{0%,100%{transform:scale(0.7);opacity:0.4}50%{transform:scale(1);opacity:1}}
+  </style>
+</head>
+<body>
+  <div id="loading">
+    <div class="dots"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+    <p>Loading portfolio...</p>
+  </div>
+  <script src="main.dart.js" type="application/javascript"></script>
+  <script>
+    window.addEventListener('flutter-first-frame', () => {
+      const el = document.getElementById('loading');
+      el.style.opacity = '0';
+      setTimeout(() => el.remove(), 500);
+    });
+  </script>
+</body>
+</html>
